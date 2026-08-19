@@ -1,7 +1,5 @@
 # Cost-Sensitive Learning for Insurance Fraud Detection
 
-Built by [Fatima Zeidan](https://github.com/fatima-zeidan), with Leen ElSakka.
-
 ## Overview
 A machine learning system for detecting insurance fraud on a real-world claims 
 dataset (15,420 records, ~6% fraud rate) — where the real challenge isn't just 
